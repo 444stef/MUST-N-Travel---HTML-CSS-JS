@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head> 
+    <meta charset="UTF-8">
+    <title>Must'N Travel - Réservation</title>
+    <link rel="stylesheet" href="/css/style.css">
+    <script defer src="/js/header_reservation.js"></script>
+    <script defer src="/js/reservation.js"></script>
+
+</head>
+
+<body>
+
+<main>
+    <h1 id="destination_title"></h1>
+
+    <div class="reservation-hero">
+    <img id="destination_image" src="" alt="Destination">
+
+    <p id="destination_description" class="destination-description"></p>
+    </div>
+
+    <p id="prix_jour"></p>
+
+
+    <form class="reservation-form" id="form-reservation">
+        <fieldset>
+            <legend>Dates</legend>
+            <label>
+                Date de départ *
+                <input type="date" name="date-depart" id="date-depart" required>
+            </label>
+            <br><br>
+
+            <label>
+                Date de retour *
+                <input type="date" name="date-retour" id="date-retour" required>
+            </label>
+        </fieldset>
+
+        <br>
+
+        <fieldset>
+            <legend>Participants</legend>
+            <label>
+                Adultes *
+                <input type="number" name="adultes" min="1" value="1" required>
+            </label>
+            <br><br>
+
+            <label>
+                Enfants (-12 ans) *
+                <input type="number" name="enfants" min="0" value="0" required>
+            </label>
+        </fieldset>
+
+        <br>
+
+        <label>
+            <input type="checkbox" name="petit-dej" value="oui">
+            Petit-déjeuner ? (+15€/personne/jour)
+        </label>
+
+        <br><br>
+
+        <p id="erreur" style="color:red; font-weight:bold;"></p>
+        <button type = "submit">Ajouter au panier</button>
+
+
+        <p><strong>Prix total :</strong> <span id="prix-total">0 €</span></p>
+    </form>
+
+    <p class="note">* champs obligatoires</p>
+</main>
+
+    <script src="/js/header.js"></script>
+    <script src="/js/footer.js"></script>
+</body>
+</html>

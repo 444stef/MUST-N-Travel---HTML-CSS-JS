@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head> 
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Must'N Travel - Agence de voyage</title>
+    <link rel="stylesheet" href="/css/style.css">
+    <script defer src="/js/meteo.js"></script>
+    <script defer src="/js/accueil.js"></script>
+
+</head>
+
+<body>
+    <template id="template_destination">
+    <article class="destination-card">
+            <a class="dest_link" href="#">
+            <img class="dest_img" src="" alt="" />
+            <h3 class="dest_nom"></h3>
+        </a>
+         <p class="meteo">
+            <span class="temperature">...</span></p>
+    </article>
+    </template>
+    <main class="container">
+        <section class="destinations" id="liste_destinations"></section>
+    </main>
+
+    <script src="/js/header.js"></script>
+    <script src="/js/footer.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Must'N Travel - Confirmation</title>
+    <link rel="stylesheet" href="/css/style.css">
+    <link rel="stylesheet" href="/css/confirmation.css">
+    <script defer src="/js/header.js"></script>
+    <script defer src="/js/footer.js"></script>
+    <script defer src="/js/confirmation.js"></script>
+</head>
+
+<body>
+<main class="container">
+    <section id = "titre">
+    <h1>Confirmation de votre commande</h1>
+    </section>
+
+    <section id="recap_panier">
+        <h2>Récapitulatif de votre panier</h2>
+
+        <table>
+            <thead>
+                <tr>
+                    <th>Destination</th>
+                    <th>Dates</th>
+                    <th>Adultes</th>
+                    <th>Enfants</th>
+                    <th>Petit-déjeuner</th>
+                    <th>Prix (€)</th>
+                </tr>
+            </thead>
+            <tbody id="panier_liste"></tbody>
+        </table>
+    </section>
+
+    <p id="prix_total"><strong>Total : </strong><span>0</span> €</p>
+
+    <button id="fin_commande">Terminer la commande</button>
+</main>
+</body>
+</html>
+

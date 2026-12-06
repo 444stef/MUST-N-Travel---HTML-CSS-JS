@@ -1,0 +1,74 @@
+/*Page de confirmation*/
+
+.container {
+    max-width: 1000px;
+    margin: 40px auto;
+    padding: 30px;
+}
+
+#titre h1 {
+    text-align: center;
+    color: #2c3e50;
+    margin-bottom: 30px;
+}
+
+/* Carte récap*/
+#recap_panier {
+    background: white;
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0 6px 20px rgba(0,0,0,0.1);
+}
+
+#recap_panier h2 {
+    text-align: center;
+    color: #3da4cd;
+    margin-bottom: 20px;
+}
+
+/* Tableau */
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th {
+    background: #eaf6fb;
+    padding: 12px;
+    color: #2c3e50;
+}
+
+td {
+    padding: 12px;
+    text-align: center;
+    border-bottom: 1px solid #eee;
+}
+
+/* Total*/
+#prix_total {
+    text-align: right;
+    font-size: 1.4rem;
+    margin: 25px 0;
+}
+
+#prix_total span {
+    color: #3da4cd;
+    font-weight: bold;
+}
+
+/*Bouton */
+#fin_commande {
+    display: block;
+    margin: 0 auto;
+    padding: 14px 35px;
+    background: #3da4cd;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+#fin_commande:hover {
+    background: #2c9cc3;
+}
